@@ -1,0 +1,8 @@
+=============== Feb 17, 2026 (IST) ===============
+10:02:23.563854 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+10:02:23.574247 db@open opening
+10:02:23.575209 version@stat F·[] S·0B[] Sc·[]
+10:02:23.579894 db@janitor F·2 G·0
+10:02:23.579929 db@open done T·5.660291ms
+10:02:23.581493 db@close closing
+10:02:23.581544 db@close done T·50.625µs
